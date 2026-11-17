@@ -35,7 +35,7 @@
 [push]
 	default = simple
 [pull]
-	rebase = true
+	rebase = false
 	ff = true
 [cola]
 	spellcheck = false

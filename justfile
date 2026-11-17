@@ -18,6 +18,7 @@ install-system-packages:
       cmake libgit2-dev libsecret-1-dev libfribidi-dev libharfbuzz-dev libpoppler-cpp-dev \
       libarchive-dev
   uv tool install td-watson
+  uv tool install --with jinja2-time copier
 
 # Install GUI apps
 install-gui-packages:
