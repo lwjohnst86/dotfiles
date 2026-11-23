@@ -24,7 +24,7 @@
 	unstage = reset HEAD --
 	merge-dev = merge --no-commit --squash
 	merge-main = merge --no-ff --no-commit
-	ci2 = commit -S
+  pull-main = pull origin main --no-ff --no-rebase --no-commit
 
 [credential]
 	helper = cache --timeout=1800
