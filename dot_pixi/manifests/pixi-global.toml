@@ -215,3 +215,18 @@ shortcuts = ["ghostty"]
 channels = ["conda-forge"]
 dependencies = { maturin = "*" }
 exposed = { maturin = "maturin" }
+
+[envs.rattler-build]
+channels = ["conda-forge"]
+dependencies = { rattler-build = "*" }
+exposed = { rattler-build = "rattler-build" }
+
+[envs.rust]
+channels = ["conda-forge"]
+dependencies = { rust = "*" }
+exposed = { cargo = "cargo", cargo-clippy = "cargo-clippy", cargo-fmt = "cargo-fmt", clippy-driver = "clippy-driver", rust-gdb = "rust-gdb", rust-gdbgui = "rust-gdbgui", rust-lldb = "rust-lldb", rustc = "rustc", rustdoc = "rustdoc", rustfmt = "rustfmt" }
+
+[envs.radian]
+channels = ["conda-forge"]
+dependencies = { radian = "*" }
+exposed = { radian = "radian" }
