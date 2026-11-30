@@ -25,6 +25,7 @@
 	merge-dev = merge --no-commit --squash
 	merge-main = merge --no-ff --no-commit
   pull-main = pull origin main --no-ff --no-rebase --no-commit
+  rpo = remote prune origin
 
 [credential]
 	helper = cache --timeout=1800
