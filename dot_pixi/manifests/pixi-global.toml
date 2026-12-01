@@ -230,3 +230,8 @@ exposed = { cargo = "cargo", cargo-clippy = "cargo-clippy", cargo-fmt = "cargo-f
 channels = ["conda-forge"]
 dependencies = { radian = "*" }
 exposed = { radian = "radian" }
+
+[envs.yq]
+channels = ["https://prefix.dev/github-releases"]
+dependencies = { yq = "*" }
+exposed = { yq = "yq" }
