@@ -23,8 +23,8 @@
 	dt = difftool
 	unstage = reset HEAD --
 	merge-dev = merge --no-commit --squash
-	merge-main = merge --no-ff --no-commit
-  pull-main = pull origin main --no-ff --no-rebase --no-commit
+	merge-main = merge --no-commit
+  pull-main = pull origin main --no-rebase --no-commit
   rpo = remote prune origin
 
 [credential]
