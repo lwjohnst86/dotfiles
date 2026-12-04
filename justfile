@@ -26,7 +26,7 @@ install-gui-packages:
   sudo snap install vivaldi bitwarden proton-vpn
   flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
   flatpak install --noninteractive flathub com.brave.Browser org.telegram.desktop \
-    com.github.xournalpp.xournalpp org.jabref.jabref
+    com.github.xournalpp.xournalpp org.jabref.jabref dev.vencord.Vesktop
 
 # Set zsh to default shell
 set-zsh:
