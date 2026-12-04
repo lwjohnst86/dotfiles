@@ -235,3 +235,8 @@ exposed = { radian = "radian" }
 channels = ["https://prefix.dev/github-releases"]
 dependencies = { yq = "*" }
 exposed = { yq = "yq" }
+
+[envs.imagemagick]
+channels = ["https://prefix.dev/conda-forge"]
+dependencies = { imagemagick = "*" }
+exposed = { "Magick++-config" = "Magick++-config", MagickCore-config = "MagickCore-config", MagickWand-config = "MagickWand-config", animate = "animate", compare = "compare", composite = "composite", conjure = "conjure", convert = "convert", display = "display", identify = "identify", import = "import", magick = "magick", magick-script = "magick-script", mogrify = "mogrify", montage = "montage", stream = "stream" }
