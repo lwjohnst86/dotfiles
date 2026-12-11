@@ -18,13 +18,10 @@
 	br = branch
 	ci = commit
 	st = status -s -b
-	wdiff = diff --color-words
-	cdiff = diff --word-diff-regex=. --word-diff=color
-	dt = difftool
 	unstage = reset HEAD --
-	merge-dev = merge --no-commit --squash
   merge-main = merge --no-commit
-  pull-main = pull origin main --no-rebase --no-commit
+  pmr = pull origin main --rebase
+  pmnc = pull origin main --no-commit
   rpo = remote prune origin
 
 [credential]
