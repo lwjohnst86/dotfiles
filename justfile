@@ -7,6 +7,7 @@ update:
   sudo apt upgrade -y
   sudo apt autoremove -y
   pixi global update
+  pixi global sync
   flatpak update
   ya pkg upgrade
 
