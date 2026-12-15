@@ -8,6 +8,7 @@ alias wt='watson status'
 alias we='watson edit'
 alias ghic='gh issue create'
 alias ghprc='gh pr create'
+alias gh-release='gh workflow run release-github.yml'
 alias cat="coreutils cat"
 alias head="coreutils head"
 alias pwd="coreutils pwd"
