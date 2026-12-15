@@ -245,3 +245,8 @@ exposed = { "Magick++-config" = "Magick++-config", MagickCore-config = "MagickCo
 channels = ["conda-forge"]
 dependencies = { rig = "*" }
 exposed = { rig = "rig", rig-shim = "rig-shim" }
+
+[envs.direnv]
+channels = ["conda-forge"]
+dependencies = { direnv = "*" }
+exposed = { direnv = "direnv" }
