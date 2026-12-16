@@ -205,12 +205,6 @@ channels = ["https://prefix.dev/github-releases"]
 dependencies = { harper = "*" }
 exposed = { harper-cli = "harper-cli" }
 
-[envs.ghostty]
-channels = ["conda-forge"]
-dependencies = { ghostty = "*" }
-exposed = { ghostty = "ghostty" }
-shortcuts = ["ghostty"]
-
 [envs.maturin]
 channels = ["conda-forge"]
 dependencies = { maturin = "*" }
@@ -245,6 +239,17 @@ exposed = { "Magick++-config" = "Magick++-config", MagickCore-config = "MagickCo
 channels = ["conda-forge"]
 dependencies = { rig = "*" }
 exposed = { rig = "rig", rig-shim = "rig-shim" }
+
+[envs.ghostty]
+channels = ["conda-forge"]
+dependencies = { ghostty = "*" }
+exposed = { ghostty = "ghostty" }
+shortcuts = ["ghostty"]
+
+[envs.htop]
+channels = ["conda-forge"]
+dependencies = { htop = "*" }
+exposed = { htop = "htop" }
 
 [envs.direnv]
 channels = ["conda-forge"]
